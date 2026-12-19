@@ -1,0 +1,11 @@
+{
+  "raw_rows": 1361,
+  "alloys": 450,
+  "n_features": 40,
+  "n_train": 315,
+  "n_test": 135,
+  "smote_rows": 744,
+  "smote_synthetic": 294,
+  "smote_n_train": 520,
+  "smote_n_test": 224
+}
